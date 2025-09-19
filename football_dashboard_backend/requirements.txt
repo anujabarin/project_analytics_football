@@ -1,0 +1,10 @@
+Flask
+flask-cors
+psycopg2-binary
+python-dotenv
+google-genai==1.7.0
+pandas
+requests
+plotly==6.0.1
+redis==6.0.0
+gunicorn
